@@ -32,3 +32,4 @@ if __name__ == "__main__":
 
 # Second revision Dec 26: fridge, car, password -- three
 # small surrenders, still one breath.
+# Third pass Dec 26: ran it, output unchanged.
